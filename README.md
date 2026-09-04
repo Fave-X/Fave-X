@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # FaveDigitals
 
 ### Web3 Data Analyst | On-Chain Analytics | Blockchain Researcher
