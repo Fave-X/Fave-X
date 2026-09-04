@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Favour Tabugbo (FaveDigitals)
+# FaveDigitals
 
 ### Web3 Data Analyst | On-Chain Analytics | Blockchain Researcher
 
