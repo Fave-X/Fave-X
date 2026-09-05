@@ -1,10 +1,10 @@
 # FaveDigitals
 
-### Web3 Data Analyst | On-Chain Analytics | Blockchain Researcher
+### Web3 Data Analyst | On-Chain Analytics | Blockchain Research
 
 I analyse blockchain data to uncover trends, user behaviour, protocol activity, and publish insights.
 
-My work combines **SQL, Python, Dune Analytics, blockchain explorers, and data visualization** to turn raw on-chain activity into clear, research-driven insights.
+My work combines **SQL, Python, blockchain data platforms, explorers, and data visualization** to turn raw on-chain activity into clear, research-driven insights.
 
 ---
 
