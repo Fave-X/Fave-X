@@ -145,4 +145,4 @@ Research Insight
 
 ---
 
-### I focus on producing analysis that is reproducible, interpretable, and grounded in on-chain evidence.
+I focus on producing analysis that is reproducible, interpretable, and grounded in on-chain evidence.
