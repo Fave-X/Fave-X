@@ -26,6 +26,7 @@ On-chain analytics · DeFi protocol research · Stablecoin & payments data · SQ
 
 ## Find me
 
-[Portfolio](https://favedigitals.vercel.app) · [X](https://x.com/FaveDigitalsHQ) · [Paragraph (https://paragraph.com/@FaveDigitalsHQ) · [Telegram](https://t.me/FaveDigitals)
+[Portfolio](https://favedigitals.vercel.app) · [X](https://x.com/FaveDigitalsHQ) · 
+[Paragraph](https://paragraph.com/@FaveDigitalsHQ) · [Telegram](https://t.me/FaveDigitals)
 
 Open to remote roles in on-chain analytics, AML/compliance investigations and Web3 research.
