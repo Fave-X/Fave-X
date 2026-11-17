@@ -1,146 +1,31 @@
-# FaveDigitals
+# Hi, I'm Favour 👋
 
-### Web3 Data Analyst | On-Chain Analytics | Blockchain Research
+**Web3 data analyst** focused on stablecoins, payment rails and on-chain research. Lagos, Nigeria.
 
-I analyse blockchain data to uncover trends, user behaviour, protocol activity, and publish insights.
+I trained as a biochemist and worked in pharmaceutical QC, and I bring the same habits to on-chain data: document the method, keep the evidence, and don't publish a number I can't trace back to its source.
 
-My work combines **SQL, Python, blockchain data platforms, explorers, and data visualization** to turn raw on-chain activity into clear, research-driven insights.
+## Featured work
 
----
+**[Dollar Rails](https://dollar-rails.vercel.app)** ·
+Multi-chain stablecoin intelligence dashboard covering Ethereum, Tron, Solana, BNB Chain, Base and Arbitrum. It tests five hypotheses about where digital dollars sit, how they move and who they serve, using only free data with every method documented.
+> Ethereum + Tron hold ~79% of stablecoin supply but carry ~16% of sub-$1,000 transfers.
 
-## About Me
+**[ADI Chain Live Dashboard](https://adi-dashboard-sandy.vercel.app)** · [Dune](https://dune.com/favedigitals/adi-chain-overview)
+Live network dashboard for ADI Chain (React, Vite, Chart.js, Tailwind) plus an on-chain overview on Dune.
 
-I'm a Web3 Data Analyst focused on understanding what is happening on-chain.
+## What I work with
 
-I work with blockchain data to investigate:
+On-chain analytics · DeFi protocol research · Stablecoin & payments data · SQL (Dune) · Python · JavaScript · RPC / block-explorer APIs · DefiLlama, CoinGecko
 
-- Protocol and ecosystem activity
-- Token and stablecoin behaviour
-- Wallet and address activity
-- Transaction and transfer patterns
-- On-chain growth and adoption
-- DeFi and Web3 market trends
+## Background
 
-My approach is research-driven: **define the question → collect the data → validate the data → analyse → visualize → communicate the finding.**
+- Active in Web3 and DeFi since 2023; tested 50+ DeFi, Layer 2 and AI protocols
+- Supported users of testnet platforms through Discord and Telegram, and helped projects publish user guides
+- Co-organised BlockFest Africa
+- BSc Biochemistry, COOU (CGPA 4.02/5.0)
 
----
+## Find me
 
-## Featured Projects
+[Portfolio](https://favedigitals.vercel.app) · [X](https://x.com/FaveDigitalsHQ) · [Paragraph (https://paragraph.com/@FaveDigitalsHQ) · [Telegram](https://t.me/FaveDigitals)
 
-### Stablecoin On-Chain Analytics
-
-A multi-chain analysis of **USDT, USDC, DAI, and EURC**, examining supply, transfer activity, active addresses, chain distribution, and peg stability.
-
-**Focus:** On-chain supply, transaction activity, address behaviour, cross-chain distribution, and stablecoin comparison.
-
-**Tools:** Dune Analytics, SQL, Blockchain Data
-
-**Status:** In Progress
-
----
-
-### ADI Chain Live Dashboard
-
-A live analytics dashboard monitoring activity on ADI Chain.
-
-**Metrics include:**
-- Transactions
-- Active addresses
-- Token transfers
-- Top holders
-- Daily transaction activity
-
-**Tools:** Dune Analytics, SQL, JavaScript
-
-[View Dashboard](https://adi-dashboard-sandy.vercel.app/)
-
-[View Repository](https://github.com/Fave-X/adi-chain-live-dashboard)
-
----
-
-### ADI Chain — 30-Day On-Chain Analysis
-
-A 30-day post-mainnet analysis of ADI Chain using on-chain data.
-
-The analysis examines transaction activity, active addresses, token transfers, holder distribution, and daily network activity.
-
-**Tools:** Dune Analytics, SQL
-
-[View Analysis](https://dune.com/favedigitals/adi-chain-overview)
-
-[View Repository](https://github.com/Fave-X/adi-chain-overview-dune-analytics)
-
----
-
-### L0st n F0und — Complete On-Chain Analytics
-
-An on-chain analytics project focused on extracting and analysing blockchain activity to understand protocol and ecosystem behaviour.
-
-**Tools:** Dune Analytics, SQL, Blockchain Data
-
-[View Dune Dashboard](https://dune.com/favedigitals/l0st-n-f0und-lnf0-complete-on-chain-analytics)
-
----
-
-## Skills
-
-### Blockchain & On-Chain Analytics
-
-- Dune Analytics
-- On-chain data analysis
-- Blockchain explorers
-- Token analytics
-- Wallet/address analysis
-- DeFi analytics
-- Protocol research
-
-### Data & Analytics
-
-- SQL
-- Python
-- Data cleaning
-- Exploratory data analysis
-- Data visualization
-- Dashboard development
-- Analytical research
-
-### Tools
-
-- Dune Analytics
-- GitHub
-- Blockscout
-- Arkham
-- Power BI
-- Python
-- SQL
-
----
-
-## Currently Building
-
-- Multi-chain stablecoin analytics
-- DeFi protocol analytics
-- On-chain behavioural analysis
-
----
-
-## My Analytical Workflow
-
-```text
-Research Question
-       ↓
-Data Discovery
-       ↓
-On-Chain Data Extraction
-       ↓
-Data Validation
-       ↓
-SQL Analysis
-       ↓
-Metric Development
-       ↓
-Visualization
-       ↓
-Research Insight
-
-I focus on producing analysis that is reproducible, interpretable, and grounded in on-chain evidence.
+Open to remote roles in on-chain analytics, AML/compliance investigations and Web3 research.
